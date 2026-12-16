@@ -54,8 +54,6 @@ python -m pip install -r requirements.txt
 GOOGLE_API_KEY=발급받은_키
 ```
 
-> ⚠️ `.env` 파일은 `.gitignore`에 들어 있어 GitHub에 올라가지 않습니다. 키는 절대 공개하지 마세요.
-
 ### 5. 실행 🎉
 
 ```bash
