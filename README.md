@@ -249,11 +249,6 @@ User Query → Query Augmentation → Retriever → Relevant Documents → LLM �
 
 ---
 
-## 👤 Author
-
-**(이름)**
-(학과), (학교)
-
 ---
 
 ## Purpose
