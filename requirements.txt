@@ -1,0 +1,20 @@
+# LLM & 에이전트
+langchain
+langchain-core
+langchain-google-genai
+python-dotenv
+
+# RAG
+langchain-community
+langchain-text-splitters
+langchain-chroma
+chromadb
+pymupdf
+
+# 웹 애플리케이션
+streamlit
+fpdf2          # PDF 일정표 만들기
+
+# 기타 (윈도우 현지 시각 계산, 노트북 실행)
+tzdata
+ipykernel
